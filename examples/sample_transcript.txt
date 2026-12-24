@@ -1,0 +1,8 @@
+Title: Weekly product sync
+Date: 2026-12-21
+[00:00:12] Alice Chen: I will send the budget draft by Friday.
+[00:00:40] Priya Sharma: I'll review the vendor quotes by tomorrow.
+[00:01:05] Marco Ruiz: Priya, can you book the venue by Dec 28?
+[00:01:30] Alice Chen: We decided to launch in January.
+[00:02:02] Marco Ruiz: What is the final headcount?
+[00:02:20] Priya Sharma: Action: Marco to draft the announcement by end of week.

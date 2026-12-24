@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meetnotes"
+version = "0.1.0"
+description = "Transcripts to actions, owners, deadlines: rule-based meeting note extraction with a labelled evaluation."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+meetnotes = "meetnotes.cli:main"
+
+[tool.setuptools]
+packages = ["meetnotes"]
